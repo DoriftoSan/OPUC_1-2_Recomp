@@ -1,14 +1,16 @@
 # One Piece Unlimited Cruise 1 & 2 — PC port (static recompilation)
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/fMENAfAXbV)
+
 > **This repository does not contain the games.** The launcher rebuilds them for PC from **your own copy** of the European Wii discs. No game file is distributed here.
 
 Native PC port of **One Piece Unlimited Cruise 1 – The Treasure Beneath the Waves** and **One Piece Unlimited Cruise 2 – Awakening of a Hero** (Wii, European releases). The game's PowerPC code is translated to C++ and compiled for Windows on your own PC: this is not an emulator.
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/fMENAfAXbV)
-
 ## Requirements
 
-- Windows 10 or 11, 64-bit, DirectX 12 capable GPU.
+- **Windows only**: Windows 10 or 11, 64-bit, DirectX 12 capable GPU.
 - About 6 GB of free space per game.
 - Your own copy of the European disc, as `.rvz`, `.iso`, `.wbfs`, `.ciso`, `.gcz` or `.wia`:
   - One Piece Unlimited Cruise 1 (ID `ROUPAF`)
@@ -16,6 +18,10 @@ Native PC port of **One Piece Unlimited Cruise 1 – The Treasure Beneath the Wa
 - An Xbox or compatible controller is recommended (Switch and PlayStation controllers work through SDL); keyboard is supported too.
 
 ## Installation
+
+**With [RecompLauncher](https://recomplauncher.com):** add the game, pick your disc image when asked (one per game), and press Play. The launcher runs the setup for you.
+
+**By hand:**
 
 1. Download `OPUC-vX.Y.Z-Windows-x64.zip` from the **[Releases](../../releases)** page and extract it anywhere.
 2. Run **`OPUC Launcher.exe`**.
@@ -41,12 +47,16 @@ Default controls and all details are in `LISEZMOI.txt` (French) inside the zip.
 
 ## Reporting a problem
 
-Open an issue and attach:
+For help, questions or to share your runs, join the **[Discord server](https://discord.gg/fMENAfAXbV)**.
+
+To report a bug, open an issue and attach:
 - `diagnostic.txt` (next to `opuc.ini`, written every session: hardware, detected controllers, settings);
 - the logs from the `logs\` folder;
 - what you were doing, and roughly when in the session.
 
 **Never attach** the `ROUPAF\` or `RIUPAF\` folders: they contain the game.
+
+---
 
 ## How this port was made
 
