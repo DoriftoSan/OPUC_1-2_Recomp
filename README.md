@@ -46,6 +46,10 @@ Open an issue and attach:
 
 **Never attach** the `ROUPAF\` or `RIUPAF\` folders: they contain the game.
 
+## How this port was made
+
+This recompilation was built largely with Claude Code (Anthropic's AI coding agent), working step by step with me who directed the work, played and tested every change and decided what the port should become.
+
 ---
 
 ## Legal
