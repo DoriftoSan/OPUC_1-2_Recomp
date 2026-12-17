@@ -4,6 +4,8 @@
 
 Native PC port of **One Piece Unlimited Cruise 1 – The Treasure Beneath the Waves** and **One Piece Unlimited Cruise 2 – Awakening of a Hero** (Wii, European releases). The game's PowerPC code is translated to C++ and compiled for Windows on your own PC: this is not an emulator.
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/fMENAfAXbV)
+
 ## Requirements
 
 - Windows 10 or 11, 64-bit, DirectX 12 capable GPU.
