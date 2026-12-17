@@ -1,0 +1,122 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "One Piece Unlimited Cruise 1 & 2 (PC port)",
+  "inputs": [
+    {
+      "id": "roupaf",
+      "label": "One Piece Unlimited Cruise 1 - your European Wii disc (ROUPAF)",
+      "optional": true,
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "rvz",
+            "iso",
+            "wbfs",
+            "ciso",
+            "gcz",
+            "wia",
+            "gcm"
+          ]
+        }
+      ],
+      "check": {
+        "ids": [
+          "ROUPAF"
+        ]
+      }
+    },
+    {
+      "id": "riupaf",
+      "label": "One Piece Unlimited Cruise 2 - your European Wii disc (RIUPAF)",
+      "optional": true,
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "rvz",
+            "iso",
+            "wbfs",
+            "ciso",
+            "gcz",
+            "wia",
+            "gcm"
+          ]
+        }
+      ],
+      "check": {
+        "ids": [
+          "RIUPAF"
+        ]
+      }
+    }
+  ],
+  "prepare": {
+    "program": [
+      "OPUC Launcher.exe"
+    ],
+    "args": [
+      "--prepare",
+      "--uc1={input:roupaf}",
+      "--uc2={input:riupaf}"
+    ],
+    "label": "Extracting the disc and recompiling the game (a few minutes)",
+    "keeps_copy": true
+  },
+  "start": {
+    "program": [
+      "OPUC Launcher.exe"
+    ]
+  },
+  "games": [
+    {
+      "id": "roupaf",
+      "name": "One Piece Unlimited Cruise 1",
+      "args": [
+        "--play",
+        "ROUPAF"
+      ],
+      "inputs": [
+        "roupaf"
+      ],
+      "saves": [
+        "{install}/ROUPAF/nand/title/00010000/524f5550/data"
+      ]
+    },
+    {
+      "id": "riupaf",
+      "name": "One Piece Unlimited Cruise 2",
+      "args": [
+        "--play",
+        "RIUPAF"
+      ],
+      "inputs": [
+        "riupaf"
+      ],
+      "saves": [
+        "{install}/RIUPAF/nand/title/00010000/52495550/data"
+      ]
+    }
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{install}/ROUPAF",
+        "if": "{install}/ROUPAF/jeu.complet"
+      },
+      {
+        "path": "{install}/RIUPAF",
+        "if": "{install}/RIUPAF/jeu.complet"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{install}/logs"
+      }
+    ]
+  },
+  "exit_codes": {
+    "0": "ok"
+  }
+}
