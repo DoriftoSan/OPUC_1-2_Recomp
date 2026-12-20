@@ -34,7 +34,7 @@ The launcher and in-game menu are available in English, French, German, Spanish 
 
 ## Features
 
-- Render resolution up to 4K, 16:9 or 4:3, fullscreen (F11), anisotropic filtering.
+- Render resolution up to 4K, 21:9, 16:9 or 4:3, fullscreen (F11), anisotropic filtering.
 - Image enhancement shader: FXAA, sharpening, vibrance, contrast, sun rays, vignette.
 - Wiimote + Nunchuk controls fully remappable on controller and keyboard (shake, tilt, dodge, fishing cast…).
 - In-game settings menu: **F10** (or click both sticks).
