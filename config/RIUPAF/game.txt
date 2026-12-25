@@ -1,0 +1,17 @@
+# Adresses propres au jeu utilisées par le runtime (portées vers l'autre épisode par tools/portcfg.py)
+# nom  adresse  [fonction]
+SWAP_SP 0x80698590  # 5 réf.
+CUR_FIBER 0x80698598  # 3 réf.
+AX_PB_ARRAY 0x80698120  # 13 réf.
+AX_PB_COUNT 0x8069812C  # 13 réf.
+AX_TASK 0x806050E0  # 4 réf.
+INTERRUPT_TABLE_PTR 0x80697CF0  # 4 réf.
+IPC_HEAP_HID 0x806961A4  # 21 réf.
+DECREMENTER_CB 0x80279DF8 fonction
+GAME_INFO_PTR 0x80697778  # 103 réf.
+CHARA_TABLE_PTR 0x80697690  # 4 réf.
+BOSS_COUNT 0x80695620  # 37 réf.
+CHARA_FIGHT 0x8014BE38 fonction
+FIGHT_GET_ATK 0x80131BA0 fonction
+FIGHT_SET_ATK 0x80131AF8 fonction
+ENEMY_MOVE_CB 0x80090E18            # mods.cpp : rappel de la tâche de déplacement d'un ennemi (fn_8008FCCC)

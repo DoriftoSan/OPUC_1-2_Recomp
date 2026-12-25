@@ -1,0 +1,7 @@
+object: orig/RIUPAF/sys/main.dol
+hash: 9abc83086281d0f822be3edd3be59d02d8ac3b41
+symbols: config/RIUPAF/symbols.txt
+splits: config/RIUPAF/splits.txt
+detect_objects: true
+detect_strings: true
+write_asm: true

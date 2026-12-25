@@ -1,0 +1,17 @@
+# Adresses propres au jeu utilisées par le runtime (portées vers l'autre épisode par tools/portcfg.py)
+# nom  adresse  [fonction]
+SWAP_SP 0x8068B090                 # alfiber.cpp : pile de l'autre côté de la bascule ALFiber
+CUR_FIBER 0x8068B098               # alfiber.cpp : objet ALFiber courant
+AX_PB_ARRAY 0x8068AC20             # audio.cpp : __AXPBArray
+AX_PB_COUNT 0x8068AC2C             # audio.cpp : nombre de PB
+AX_TASK 0x805F7C20                 # audio.cpp : DSPTaskInfo de la tâche AX
+INTERRUPT_TABLE_PTR 0x8068A800     # events.cpp
+IPC_HEAP_HID 0x80688CDC            # ios.cpp : hid du tas IPC
+DECREMENTER_CB 0x8026C220 fonction # events.cpp : DecrementerExceptionCallback
+GAME_INFO_PTR 0x8068A298           # mods.cpp : objet de la partie (difficulté en +12, GameGetLevel)
+CHARA_TABLE_PTR 0x8068A1B0         # mods.cpp : table des personnages (boss à partir de l'entrée 4)
+BOSS_COUNT 0x80688150              # mods.cpp : nombre de boss (BossGetPos)
+CHARA_FIGHT 0x8014A0F4 fonction    # mods.cpp : objet de combat d'un personnage
+FIGHT_GET_ATK 0x8012FE58 fonction  # mods.cpp : coefficient d'attaque (lecture)
+FIGHT_SET_ATK 0x8012FDB0 fonction  # mods.cpp : coefficient d'attaque (écriture)
+ENEMY_MOVE_CB 0x8008FCCC            # mods.cpp : rappel de la tâche de déplacement d'un ennemi (fn_8008FCCC)

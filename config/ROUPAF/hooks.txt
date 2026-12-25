@@ -1,0 +1,15 @@
+# adresse  crochet   (appel de ppc_hook_<nom> avant l'instruction)
+0x80274DB4 idle      # SelectThread : attente d'un thread prêt
+0x80037E44 fishing   # contrôleur de pêche (fn_80037A60) : phase r25+28 avant le switch (lancer de ligne sur RT)
+0x80040178 player    # lecteur de mouvements du joueur (une fois par image en jeu, jamais dans les menus) : A/B Xbox de jeu ; r3 = objet du joueur (personnage en +136)
+0x804CC5B8 gameplay  # lecteur de secousses des attaques (idem)
+0x80245824 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80245874 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x802458D8 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80245928 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80245A48 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80245A94 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80245AE4 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80245B98 savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80245C4C savemenu  # gestionnaire de sauvegarde (fn_80245780) : attente de réponse à un message -> boutons en disposition menu
+0x80205FA0 savebook  # livre des sauvegardes : boucle principale (une fois par image, hors dialogues) -> têtes de mort Kaizo

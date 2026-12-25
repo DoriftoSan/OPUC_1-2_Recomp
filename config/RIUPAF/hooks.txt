@@ -1,0 +1,18 @@
+# adresse  crochet   (appel de ppc_hook_<nom> avant l'instruction)
+0x8028298C idle      # SelectThread : attente d'un thread prêt
+0x800385E4 fishing   # contrôleur de pêche (fn_80037A60) : phase r25+28 avant le switch (lancer de ligne sur RT)
+0x80040988 player    # lecteur de mouvements du joueur (une fois par image en jeu, jamais dans les menus) : A/B Xbox de jeu ; r3 = objet du joueur (personnage en +136)
+0x804DA40C gameplay  # lecteur de secousses des attaques (idem)
+0x802502D4 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x80250324 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x80250388 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x802503D8 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x802504F8 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x80250544 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x80250594 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x80250648 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x802506FC savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x80250748 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x80250798 savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x802508FC savemenu  # gestionnaire de sauvegarde (fn_80250220, équivalent UC2 de fn_80245780) : attente de réponse -> disposition menu
+0x8020CDA8 savebook  # livre des sauvegardes : boucle principale (une fois par image, hors dialogues) -> têtes de mort Kaizo

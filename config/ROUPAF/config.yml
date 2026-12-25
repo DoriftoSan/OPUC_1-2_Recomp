@@ -1,0 +1,7 @@
+object: orig/ROUPAF/sys/main.dol
+hash: 561102681ccb18b0b1d7b29958fe2cf25a20f15e
+symbols: config/ROUPAF/symbols.txt
+splits: config/ROUPAF/splits.txt
+detect_objects: true
+detect_strings: true
+write_asm: true

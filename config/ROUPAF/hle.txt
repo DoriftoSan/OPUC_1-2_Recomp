@@ -1,0 +1,79 @@
+# adresse  nom   (la version recompilée devient __orig_ppc_<nom>)
+# --- contextes / threads (runtime/os_thread.cpp)
+0x8026D794 OSSaveContext
+0x8026D814 OSLoadContext
+0x8026D978 OSInitContext
+# --- journal (runtime/hle_os.cpp)
+0x8026DD60 OSReport
+0x8026DDF0 OSPanic
+0x8026FF58 OSFatal
+# --- audio
+0x8026CBAC __OSInitAudioSystem
+0x8026CD74 __OSStopAudioSystem
+# --- EXI / SRAM (pas de bus EXI sur PC)
+0x802AB8F4 EXIInit
+0x80273B58 __OSInitSram
+# --- MMU / BAT / débogueur
+0x80272AC0 __OSInitMemoryProtection
+0x802B2D18 EnableMetroTRKInterrupts
+# --- interruptions (runtime/events.cpp)
+0x802719F8 OSEnableInterrupts
+0x80271A0C OSRestoreInterrupts
+# --- IOS (runtime/ios.cpp)
+0x802B72D0 __ios_Ipc2
+# --- temps (runtime/events.cpp)
+0x8026A618 PPCMtdec
+# --- Wiimote virtuelle (runtime/input.cpp)
+0x80304E6C KPADInitEx
+0x80304558 KPADReadEx
+0x802C30F0 WPADProbe
+0x802C3438 WPADGetInfoAsync
+0x802C3658 WPADControlMotor
+0x802C3758 WPADIsMotorEnabled
+0x802C3030 WPADDisconnect
+0x802C3E74 WPADControlSpeaker   # haut-parleur de la Wiimote : son joué sur le PC (audio.cpp)
+0x802C564C WPADCanSendStreamData
+0x802C56D0 WPADSendStreamData
+# --- audio (AI) : calibrage matériel du convertisseur, sans objet
+0x80288EC8 __AI_SRC_INIT
+0x8028FFCC __DSP_boot_handshake   # dialogue boîte aux lettres avec le DSP au démarrage
+0x8028F838 DSPAddTask
+0x8028F728 DSPCheckMailToDSP   # runtime/audio.cpp : DSP émulé (listes de commandes AX)
+0x8028F75C DSPSendMailToDSP
+# --- coroutines du moteur (runtime/alfiber.cpp)
+0x803DFC98 ALFiberSwitch
+0x802930E4 GXSetDrawDone
+0x802848E4 VIFlush
+0x80296B98 GXBeginDisplayList
+0x80296C4C GXEndDisplayList
+0x8032FADC CameraProjection
+0x802796D4 MTXLightPerspective
+
+# --- mods (runtime/mods.cpp)
+0x80089518 EnemyScaleSelect # EnemyParamScaleData : choix de la ligne de la difficulté (chargement de zone)
+0x80089EA0 EnemyAtkScale    # EnemyParamScaleData : coefficient d'attaque de la difficulté
+0x8008A300 EnemyInit        # apparition d'un ennemi
+0x80383188 TaskUpdate       # arbre des tâches : mise à jour d'une tâche et de ses enfants
+0x804D55E0 CharaMotionUpdate # déplacement (vitesse, racine) d'un modèle, une fois par image (boucle fn_80493B6C) ; x2 en Kaizo
+0x80362340 CharaAnimUpdate  # animation (temps +0x50) d'un objet d'animation, boucle fn_80493B6C ; x2 en Kaizo
+0x8002C078 SpecialSeqUpdate # séquence de coup spécial d'un personnage (r3 = personnage, 0 = finie), file fn_80007764 ; x2 en Kaizo
+0x803833A8 SceneUpdate      # mise à jour de la scène (avant rendu) ; x2 pendant le coup spécial d'un boss Kaizo
+
+# --- sauvegardes Kaizo (runtime/kaizo_saves.cpp)
+0x80248E70 SaveLoad         # gestionnaire de sauvegarde : lecture de system.bin ou des userNN (+48 tous, sinon +44)
+0x802484AC SaveWrite        # gestionnaire de sauvegarde : écriture de l emplacement +44
+0x8024AB84 SaveReq2         # requête « charger l emplacement r4 » (Démarrer) ; refusée si la marque Kaizo ne correspond pas
+0x8024ABBC SaveReq7         # requête « copier r5 vers r4 » : la copie garde la marque Kaizo
+0x8024ABE0 SaveReq8         # requête « effacer r4 » : retire la marque Kaizo
+
+# --- Nuzlocke (runtime/nuzlocke.cpp)
+0x80040874 NuzGameOverStart     # _GameOverStart : tout l'équipage débloqué mort -> partie Nuzlocke perdue
+0x8018FB44 NuzSelectInput       # fenêtre de choix du personnage : entrées, une fois par image (voile rouge des morts)
+
+# --- Kaizo : boss et événements à la difficulté la plus haute (runtime/mods.cpp)
+0x800B50B0 KaizoLevelBoss     # apparition d'un boss : copie la difficulté dans l'objet (+288 via fn_8006C1E8)
+0x800B60B4 KaizoLevelBoss2    # comportement réservé à la difficulté 2
+0x800A1158 KaizoLevelMsg      # message {difficulté, 2} envoyé à un objet (lu pendant les combats de boss)
+
+# --- Caméra au stick droit (runtime/camera.cpp)
+0x804BB90C CameraUpdate       # mise à jour de la caméra de jeu (une fois par image)
