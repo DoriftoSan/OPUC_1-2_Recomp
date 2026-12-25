@@ -1,0 +1,34 @@
+# Données et code du jeu : ne jamais publier
+orig/
+*.rvz
+*.iso
+*.wbfs
+*.ciso
+*.gcz
+*.wia
+*.gcm
+*.dol
+gen/
+gen_*/
+game.dll
+nand/
+textures/
+snap_*.bin
+*.dmp
+
+# Construction et sorties
+build/
+dist/
+ext/
+__pycache__/
+*.pdb
+*.exe
+tools/clangcl/
+tools/package/pipelines/
+
+# Fichiers locaux
+opuc.ini
+diagnostic*.txt
+logs/
+*.log
+shots/
