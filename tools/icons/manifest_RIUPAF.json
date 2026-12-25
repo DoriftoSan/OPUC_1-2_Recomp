@@ -1,0 +1,4092 @@
+{
+ "icons": {
+  "A": "xbox_button_color_x",
+  "B": "xbox_button_color_a",
+  "C": "xbox_lb",
+  "Z": "xbox_stick_l",
+  "1": "xbox_rb",
+  "MINUS": "xbox_button_view",
+  "PLUS": "xbox_button_menu",
+  "SHAKE": "xbox_button_color_b",
+  "RT": "xbox_rt",
+  "TILT": "xbox_stick_r",
+  "A_MENU": "xbox_button_color_a",
+  "DODGE": "xbox_lt"
+ },
+ "sizes": [
+  [
+   17,
+   17
+  ],
+  [
+   18,
+   20
+  ],
+  [
+   21,
+   23
+  ],
+  [
+   24,
+   24
+  ],
+  [
+   25,
+   16
+  ],
+  [
+   27,
+   34
+  ],
+  [
+   32,
+   21
+  ],
+  [
+   32,
+   33
+  ],
+  [
+   33,
+   33
+  ],
+  [
+   35,
+   29
+  ],
+  [
+   77,
+   34
+  ],
+  [
+   78,
+   32
+  ],
+  [
+   82,
+   32
+  ],
+  [
+   88,
+   32
+  ],
+  [
+   90,
+   32
+  ],
+  [
+   92,
+   58
+  ],
+  [
+   92,
+   60
+  ],
+  [
+   94,
+   32
+  ],
+  [
+   96,
+   32
+  ],
+  [
+   98,
+   32
+  ],
+  [
+   100,
+   32
+  ],
+  [
+   102,
+   32
+  ],
+  [
+   104,
+   32
+  ],
+  [
+   106,
+   32
+  ],
+  [
+   108,
+   32
+  ],
+  [
+   112,
+   32
+  ],
+  [
+   114,
+   32
+  ],
+  [
+   116,
+   32
+  ],
+  [
+   120,
+   32
+  ],
+  [
+   122,
+   32
+  ],
+  [
+   124,
+   41
+  ],
+  [
+   128,
+   32
+  ],
+  [
+   128,
+   66
+  ],
+  [
+   128,
+   71
+  ],
+  [
+   130,
+   32
+  ],
+  [
+   132,
+   32
+  ],
+  [
+   132,
+   71
+  ],
+  [
+   134,
+   32
+  ],
+  [
+   135,
+   35
+  ],
+  [
+   136,
+   32
+  ],
+  [
+   138,
+   32
+  ],
+  [
+   140,
+   29
+  ],
+  [
+   140,
+   32
+  ],
+  [
+   142,
+   29
+  ],
+  [
+   142,
+   32
+  ],
+  [
+   146,
+   32
+  ],
+  [
+   148,
+   32
+  ],
+  [
+   152,
+   29
+  ],
+  [
+   152,
+   32
+  ],
+  [
+   154,
+   32
+  ],
+  [
+   156,
+   32
+  ],
+  [
+   156,
+   90
+  ],
+  [
+   156,
+   92
+  ],
+  [
+   156,
+   108
+  ],
+  [
+   156,
+   144
+  ],
+  [
+   156,
+   168
+  ],
+  [
+   158,
+   32
+  ],
+  [
+   158,
+   92
+  ],
+  [
+   158,
+   144
+  ],
+  [
+   160,
+   32
+  ],
+  [
+   160,
+   108
+  ],
+  [
+   160,
+   156
+  ],
+  [
+   162,
+   32
+  ],
+  [
+   166,
+   112
+  ],
+  [
+   168,
+   32
+  ],
+  [
+   168,
+   92
+  ],
+  [
+   170,
+   32
+  ],
+  [
+   170,
+   92
+  ],
+  [
+   170,
+   108
+  ],
+  [
+   170,
+   168
+  ],
+  [
+   172,
+   32
+  ],
+  [
+   172,
+   90
+  ],
+  [
+   172,
+   92
+  ],
+  [
+   172,
+   96
+  ],
+  [
+   172,
+   102
+  ],
+  [
+   172,
+   106
+  ],
+  [
+   172,
+   108
+  ],
+  [
+   172,
+   110
+  ],
+  [
+   172,
+   112
+  ],
+  [
+   172,
+   114
+  ],
+  [
+   172,
+   128
+  ],
+  [
+   172,
+   146
+  ],
+  [
+   172,
+   148
+  ],
+  [
+   172,
+   158
+  ],
+  [
+   172,
+   172
+  ],
+  [
+   176,
+   32
+  ],
+  [
+   176,
+   90
+  ],
+  [
+   176,
+   108
+  ],
+  [
+   176,
+   112
+  ],
+  [
+   176,
+   130
+  ],
+  [
+   178,
+   32
+  ],
+  [
+   190,
+   41
+  ],
+  [
+   192,
+   32
+  ],
+  [
+   194,
+   32
+  ],
+  [
+   208,
+   32
+  ],
+  [
+   312,
+   74
+  ]
+ ],
+ "textures": {
+  "tex1_100x32_cdb80dd630f39a93_14": {
+   "archives": [
+    "Menu/It/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_102x32_48e9db1919f8b180_14": {
+   "archives": [
+    "Menu/Es/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     10,
+     4,
+     22,
+     19
+    ]
+   ]
+  },
+  "tex1_102x32_b8a34bb995e84f34_14": {
+   "archives": [
+    "Menu/It/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     6,
+     3,
+     22,
+     22
+    ]
+   ]
+  },
+  "tex1_102x32_fd560e4ae43ec3fc_14": {
+   "archives": [
+    "Menu/Es/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_104x32_c2d77c4b113f8e19_14": {
+   "archives": [
+    "Menu/De/DataBase.aar",
+    "Menu/En/DataBase.aar",
+    "Menu/Es/DataBase.aar",
+    "Menu/Fr/DataBase.aar",
+    "Menu/It/DataBase.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     4,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_104x32_cbaf8dc65de4ff5a_14": {
+   "archives": [
+    "Menu/De/DataBase.aar",
+    "Menu/En/DataBase.aar",
+    "Menu/Es/DataBase.aar",
+    "Menu/Fr/DataBase.aar",
+    "Menu/It/DataBase.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     4,
+     22,
+     19
+    ]
+   ]
+  },
+  "tex1_106x32_37fcbaf0293f6040_14": {
+   "archives": [
+    "Menu/Es/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     6,
+     3,
+     22,
+     22
+    ]
+   ]
+  },
+  "tex1_106x32_8ae548e9a5f62ed1_14": {
+   "archives": [
+    "Menu/De/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_108x32_264aa3f83d48289a_14": {
+   "archives": [
+    "Menu/It/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     4,
+     24,
+     16
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_108x32_46853537990174db_14": {
+   "archives": [
+    "Menu/De/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     4,
+     24,
+     16
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_108x32_4d675c319ae6f6d7_14": {
+   "archives": [
+    "Menu/Fr/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     4,
+     24,
+     16
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_108x32_52115b5c2d35bb98_14": {
+   "archives": [
+    "Menu/En/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     4,
+     24,
+     16
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_108x32_dc4c24e0970c3ffc_14": {
+   "archives": [
+    "Menu/Es/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     4,
+     24,
+     16
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_112x32_018722fa4dff4e74_14": {
+   "archives": [
+    "Menu/En/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     6,
+     3,
+     22,
+     22
+    ]
+   ]
+  },
+  "tex1_112x32_bfb82f9df0fb71bb_14": {
+   "archives": [
+    "Menu/De/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_112x32_dd869d9151c12e41_14": {
+   "archives": [
+    "Menu/En/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_114x32_6d77274d5e81fbc9_14": {
+   "archives": [
+    "Menu/Fr/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_116x32_6727fe406e308048_14": {
+   "archives": [
+    "Menu/Es/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_116x32_e9896c3d0672d0aa_14": {
+   "archives": [
+    "Menu/It/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_120x32_e07e8ac5979a3eba_14": {
+   "archives": [
+    "Menu/De/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     6,
+     3,
+     22,
+     22
+    ]
+   ]
+  },
+  "tex1_122x32_92ee2688ecae64ea_14": {
+   "archives": [
+    "Menu/Es/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_124x41_6c6fa32bb41d352e_14": {
+   "archives": [
+    "Menu/De/Title/TitleTop.aar"
+   ],
+   "glyphs": [
+    [
+     "A_MENU",
+     88,
+     4,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_124x41_730e6206b7756ab4_14": {
+   "archives": [
+    "Menu/En/Title/TitleTop.aar"
+   ],
+   "glyphs": [
+    [
+     "A_MENU",
+     88,
+     4,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_124x41_969deaf6198f5325_14": {
+   "archives": [
+    "Menu/Es/Title/TitleTop.aar"
+   ],
+   "glyphs": [
+    [
+     "A_MENU",
+     88,
+     4,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_124x41_e4574771d8ece1a5_14": {
+   "archives": [
+    "Menu/It/Title/TitleTop.aar"
+   ],
+   "glyphs": [
+    [
+     "A_MENU",
+     88,
+     4,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_128x32_ffc7d962e9111a76_14": {
+   "archives": [
+    "Menu/Es/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_128x66_494606742183e67e_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     13,
+     7,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_128x66_a32bdb81136256e5_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     16,
+     7,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_128x66_b840596f1b4e9454_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     11,
+     7,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_128x66_c15f5196de824b82_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     7,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_128x66_f52843d4a47e6908_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     22,
+     8,
+     20,
+     20
+    ]
+   ]
+  },
+  "tex1_128x71_041e4eeddca8d1fb_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     22,
+     9,
+     20,
+     20
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_128x71_17d8afb642fdff05_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     16,
+     8,
+     20,
+     21
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_128x71_40e11529afb0fa52_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     10,
+     9,
+     20,
+     20
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_128x71_4a4a840dcfb06bc1_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar",
+    "Menu/En/PlayDispContent.aar",
+    "Menu/Es/PlayDispContent.aar",
+    "Menu/Fr/PlayDispContent.aar",
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     18,
+     8,
+     20,
+     20
+    ]
+   ]
+  },
+  "tex1_128x71_5a29533f8976243c_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar",
+    "Menu/En/PlayDispContent.aar",
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     20,
+     8,
+     20,
+     21
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_128x71_ae74eb6407b820e3_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar",
+    "Menu/Es/PlayDispContent.aar",
+    "Menu/Fr/PlayDispContent.aar",
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     19,
+     8,
+     20,
+     21
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_130x32_0d703e4605e5ea42_14": {
+   "archives": [
+    "Menu/Fr/DataBase.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     2,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_130x32_1887dc92153db42b_14": {
+   "archives": [
+    "Menu/Fr/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     5,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_130x32_576ca3c1feaa18bc_14": {
+   "archives": [
+    "Menu/De/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     10,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_130x32_7def77b445fb7941_14": {
+   "archives": [
+    "Menu/Fr/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     10,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_132x32_20e9343a372eaef9_14": {
+   "archives": [
+    "Menu/Es/MakeItemTree.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_132x32_3d7320a12a29714b_14": {
+   "archives": [
+    "Menu/De/MakeItemTree.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_132x32_62df112f160deabf_14": {
+   "archives": [
+    "Menu/Fr/MakeItemTree.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_132x32_e9cdfc56cf731046_14": {
+   "archives": [
+    "Menu/Es/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     10,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_132x71_24923edd8ffe8cbf_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     20,
+     8,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_132x71_419b5d7ea3f9a476_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     8,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_132x71_422c54cd94f0f54a_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     24,
+     8,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_132x71_4c60746da4f629ac_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     9,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_132x71_91abfc4c12377531_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     36,
+     8,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_132x71_97841a29cfa108ef_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     16,
+     8,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_132x71_cae24ddced9f3e2d_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     9,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_134x32_9b9bec1f99254427_14": {
+   "archives": [
+    "Menu/Fr/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_134x32_ad89772de0389002_14": {
+   "archives": [
+    "Menu/Es/StatusDetail.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_134x32_c99ee7c43878e767_14": {
+   "archives": [
+    "Menu/It/MakeItemTree.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_135x35_58b7c4cb78aac055_14": {
+   "archives": [
+    "Menu/Fr/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     5,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_135x35_6e0cbaa2985b8db2_14": {
+   "archives": [
+    "Menu/En/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     5,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_135x35_79700b9834c44a69_14": {
+   "archives": [
+    "Menu/De/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     5,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_135x35_b2b8bfc9a406be34_14": {
+   "archives": [
+    "Menu/It/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     5,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_135x35_f0f82c9f150ca17e_14": {
+   "archives": [
+    "Menu/Es/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     5,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_136x32_0ece2896bc954fb2_14": {
+   "archives": [
+    "Menu/De/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_136x32_25aef6c2749858d2_14": {
+   "archives": [
+    "Menu/En/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_136x32_545ab7eb58c5a9ed_14": {
+   "archives": [
+    "Menu/En/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_136x32_5c9a26f7fa71ba9e_14": {
+   "archives": [
+    "Menu/En/MakeItemTree.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_136x32_736b37c1d3cb8856_14": {
+   "archives": [
+    "Menu/It/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     5,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_136x32_80af29fa9276d742_14": {
+   "archives": [
+    "Menu/En/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     10,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_136x32_c35d4d0aba40c572_14": {
+   "archives": [
+    "Menu/En/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_136x32_c622ac876f3e95d6_14": {
+   "archives": [
+    "Menu/Es/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     7,
+     3,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_138x32_0e81a8d4f9d4bb49_14": {
+   "archives": [
+    "Menu/Es/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_138x32_83cef8ff9fd4cee7_14": {
+   "archives": [
+    "Menu/It/DataBase.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     2,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_140x29_94f2328ec28380f1_14": {
+   "archives": [
+    "Menu/En/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     4,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_140x32_4a52deef077f6173_14": {
+   "archives": [
+    "Menu/Es/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     5,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_142x29_462ccc026fac5cf0_14": {
+   "archives": [
+    "Menu/It/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     4,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_142x32_e1326afbf0bf26f1_14": {
+   "archives": [
+    "Menu/Es/DataBase.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     2,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_146x32_9c634b9a31470e53_14": {
+   "archives": [
+    "Menu/Fr/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_148x32_4609b6f19c006ab7_14": {
+   "archives": [
+    "Menu/En/DataBase.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     2,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_148x32_9712bcbc74ba7c72_14": {
+   "archives": [
+    "Menu/En/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     5,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_148x32_b1cf9e82849073a0_14": {
+   "archives": [
+    "Menu/De/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     5,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_148x32_bda002451636f61f_14": {
+   "archives": [
+    "Menu/De/DataBase.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     8,
+     2,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_152x29_0ccde362eb254941_14": {
+   "archives": [
+    "Menu/De/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     4,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_152x29_173362b781bfc2b2_14": {
+   "archives": [
+    "Menu/Fr/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     4,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_152x29_85ab5ec37016f3c7_14": {
+   "archives": [
+    "Menu/Es/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     9,
+     4,
+     22,
+     19
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_152x32_28ec3c61bef60c80_14": {
+   "archives": [
+    "Menu/En/BaseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     7,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_152x32_8c8d99144d71a806_14": {
+   "archives": [
+    "Menu/En/StatusDetail.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_154x32_fd5ecc23c9e9c494_14": {
+   "archives": [
+    "Menu/Fr/StatusDetail.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_156x108_1ea31a1f306954e2_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     30,
+     26,
+     68,
+     55,
+     47.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     26,
+     78,
+     63
+    ]
+   ]
+  },
+  "tex1_156x108_429e04f15f6152eb_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     37,
+     26,
+     66,
+     55,
+     53.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     31,
+     26,
+     76,
+     63
+    ]
+   ]
+  },
+  "tex1_156x108_91bc9010f37cfafb_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     30,
+     26,
+     68,
+     55,
+     47.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     26,
+     78,
+     63
+    ]
+   ]
+  },
+  "tex1_156x108_b44e1c9facac13b7_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     30,
+     29,
+     67,
+     52,
+     46.5,
+     38.0,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     29,
+     77,
+     60
+    ]
+   ]
+  },
+  "tex1_156x108_fdd37593a4b37496_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     30,
+     29,
+     67,
+     52,
+     46.5,
+     38.0,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     29,
+     77,
+     60
+    ]
+   ]
+  },
+  "tex1_156x144_ec9196a656bdf731_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     38,
+     29,
+     59,
+     51,
+     50.5,
+     37.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     32,
+     29,
+     69,
+     59
+    ]
+   ]
+  },
+  "tex1_156x168_5e287ca4ca39dd7d_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     31,
+     34,
+     35
+    ],
+    [
+     "TILT",
+     34,
+     90,
+     66,
+     48,
+     52.0,
+     99.0,
+     30,
+     30
+    ]
+   ],
+   "clean": [
+    [
+     28,
+     90,
+     78,
+     52
+    ]
+   ]
+  },
+  "tex1_156x168_7bf699f9866a984b_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     31,
+     34,
+     35
+    ],
+    [
+     "TILT",
+     36,
+     90,
+     64,
+     48,
+     53.0,
+     99.0,
+     30,
+     30
+    ]
+   ],
+   "clean": [
+    [
+     30,
+     90,
+     76,
+     52
+    ]
+   ]
+  },
+  "tex1_156x32_ad95d78ab92d55ec_14": {
+   "archives": [
+    "Menu/Fr/BaseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     7,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_156x32_fc641762c2e0f895_14": {
+   "archives": [
+    "Menu/Es/BaseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     7,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_156x90_274decca67b272f2_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_156x90_a73b59814b504076_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_156x92_0e5366abc3afea9d_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_158x144_523e619a2130dac8_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     38,
+     29,
+     59,
+     51,
+     50.5,
+     37.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     32,
+     29,
+     69,
+     59
+    ]
+   ]
+  },
+  "tex1_158x32_ecce7a4772ef734e_14": {
+   "archives": [
+    "Menu/De/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_158x92_9b275b09f62f26fa_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_160x108_89d0b86e42e9f61a_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     37,
+     26,
+     66,
+     55,
+     53.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     31,
+     26,
+     76,
+     63
+    ]
+   ]
+  },
+  "tex1_160x156_84a322e57f971361_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     38,
+     29,
+     59,
+     51,
+     50.5,
+     37.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     32,
+     29,
+     69,
+     59
+    ]
+   ]
+  },
+  "tex1_160x32_585f7779e0aa17b7_14": {
+   "archives": [
+    "Menu/En/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     7,
+     3,
+     22,
+     22
+    ]
+   ]
+  },
+  "tex1_160x32_d9d8a368a2fec9cf_14": {
+   "archives": [
+    "Menu/De/BaseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     7,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_162x32_02c1cab0c0b83b61_14": {
+   "archives": [
+    "Menu/It/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_162x32_b2b0d5fb1c015db4_14": {
+   "archives": [
+    "Menu/Fr/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_162x32_d846db6ecb94507b_14": {
+   "archives": [
+    "Menu/It/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_166x112_dc985f2dc59ef78f_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     37,
+     30,
+     66,
+     55,
+     53.0,
+     40.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     31,
+     30,
+     76,
+     63
+    ]
+   ]
+  },
+  "tex1_168x32_023dd2eb892c3523_14": {
+   "archives": [
+    "Menu/It/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     7,
+     3,
+     22,
+     22
+    ]
+   ]
+  },
+  "tex1_168x32_7cbbf9396d16cc32_14": {
+   "archives": [
+    "Menu/En/EndMakeItem.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     7,
+     5,
+     22,
+     18
+    ],
+    [
+     "A",
+     44,
+     3,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_168x32_9ac79b6e30698d57_14": {
+   "archives": [
+    "Menu/De/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     7,
+     3,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_168x92_49c4a817cd0679b0_14": {
+   "archives": [
+    "Menu/Fr/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_170x108_724beeae3b71d9e9_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     37,
+     26,
+     66,
+     55,
+     53.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     31,
+     26,
+     76,
+     63
+    ]
+   ]
+  },
+  "tex1_170x108_abbd034d7df1fead_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     30,
+     26,
+     68,
+     55,
+     47.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     26,
+     78,
+     63
+    ]
+   ]
+  },
+  "tex1_170x108_d8ff07440e475c39_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     38,
+     29,
+     59,
+     51,
+     50.5,
+     37.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     32,
+     29,
+     69,
+     59
+    ]
+   ]
+  },
+  "tex1_170x168_035c529c108ecb20_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     31,
+     34,
+     35
+    ],
+    [
+     "TILT",
+     34,
+     90,
+     67,
+     48,
+     52.5,
+     99.0,
+     30,
+     30
+    ]
+   ],
+   "clean": [
+    [
+     28,
+     90,
+     79,
+     52
+    ]
+   ]
+  },
+  "tex1_170x168_86a9c7d5f1f6cceb_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     31,
+     34,
+     35
+    ],
+    [
+     "TILT",
+     34,
+     90,
+     67,
+     48,
+     52.5,
+     99.0,
+     30,
+     30
+    ]
+   ],
+   "clean": [
+    [
+     28,
+     90,
+     79,
+     52
+    ]
+   ]
+  },
+  "tex1_170x32_50624e0dc3d22704_14": {
+   "archives": [
+    "Menu/It/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     10,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_170x32_7a08c3481caf8c1c_14": {
+   "archives": [
+    "Menu/De/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_170x92_6355739e800a0da0_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_172x102_e823bd0d24402483_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     92,
+     31,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x106_2664048785c62625_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "1",
+     92,
+     30,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x106_c05cd99db93617b3_14": {
+   "archives": [
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "1",
+     92,
+     30,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x106_ef79a546e9b47541_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "1",
+     92,
+     30,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x108_2da0691eafbd3a47_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     91,
+     33,
+     30,
+     25
+    ]
+   ]
+  },
+  "tex1_172x108_5067f04fcfa19507_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     91,
+     33,
+     30,
+     25
+    ]
+   ]
+  },
+  "tex1_172x108_7c513d7bf3398424_14": {
+   "archives": [
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     91,
+     33,
+     30,
+     25
+    ]
+   ]
+  },
+  "tex1_172x108_8af9146b268020b7_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     91,
+     33,
+     30,
+     25
+    ]
+   ]
+  },
+  "tex1_172x108_919e75b3406a7c42_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     30,
+     26,
+     68,
+     55,
+     47.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     26,
+     78,
+     63
+    ]
+   ]
+  },
+  "tex1_172x108_c4001087e8316c58_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     38,
+     29,
+     59,
+     51,
+     50.5,
+     37.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     32,
+     29,
+     69,
+     59
+    ]
+   ]
+  },
+  "tex1_172x110_9dab1627c980a0ae_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     90,
+     33,
+     30,
+     24
+    ]
+   ]
+  },
+  "tex1_172x112_2025d7ecf45f862c_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     50,
+     35,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_172x112_caadcc5c945f9be1_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     38,
+     33,
+     59,
+     51,
+     50.5,
+     41.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     32,
+     33,
+     69,
+     59
+    ]
+   ]
+  },
+  "tex1_172x112_e39fb22cef41beef_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     30,
+     30,
+     68,
+     55,
+     47.0,
+     40.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     30,
+     78,
+     63
+    ]
+   ]
+  },
+  "tex1_172x114_3e3c700257ba1275_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     92,
+     31,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x114_41daeefe84aa9a7d_14": {
+   "archives": [
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     92,
+     31,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x114_455190a104bfe23e_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     92,
+     31,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x114_479ea4fd9c43071a_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     92,
+     31,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x128_bb625d31434b68d3_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     38,
+     29,
+     59,
+     51,
+     50.5,
+     37.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     32,
+     29,
+     69,
+     59
+    ]
+   ]
+  },
+  "tex1_172x146_79e8cc6d4ef39bb2_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     92,
+     31,
+     27,
+     26
+    ],
+    [
+     "A",
+     74,
+     90,
+     27,
+     26
+    ],
+    [
+     "A",
+     109,
+     90,
+     27,
+     26
+    ]
+   ]
+  },
+  "tex1_172x148_4982a3b516cbac46_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     93,
+     30,
+     27,
+     26
+    ],
+    [
+     "A",
+     75,
+     88,
+     27,
+     28
+    ],
+    [
+     "A",
+     110,
+     89,
+     27,
+     27
+    ]
+   ]
+  },
+  "tex1_172x158_0888e8d9bf943b07_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     93,
+     30,
+     27,
+     26
+    ],
+    [
+     "A",
+     75,
+     88,
+     27,
+     28
+    ],
+    [
+     "A",
+     110,
+     89,
+     27,
+     27
+    ]
+   ]
+  },
+  "tex1_172x158_56b074195fd63075_14": {
+   "archives": [
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     93,
+     30,
+     27,
+     26
+    ],
+    [
+     "A",
+     75,
+     88,
+     27,
+     28
+    ],
+    [
+     "A",
+     110,
+     89,
+     27,
+     27
+    ]
+   ]
+  },
+  "tex1_172x158_7720ab42bda76f60_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     93,
+     30,
+     27,
+     26
+    ],
+    [
+     "A",
+     75,
+     88,
+     27,
+     28
+    ],
+    [
+     "A",
+     110,
+     89,
+     27,
+     27
+    ]
+   ]
+  },
+  "tex1_172x172_27cadcdc69ef1646_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     35,
+     34,
+     35
+    ],
+    [
+     "TILT",
+     34,
+     94,
+     67,
+     48,
+     52.5,
+     103.0,
+     30,
+     30
+    ]
+   ],
+   "clean": [
+    [
+     28,
+     94,
+     79,
+     52
+    ]
+   ]
+  },
+  "tex1_172x32_adc5e479c05a8347_14": {
+   "archives": [
+    "Menu/Fr/EndMakeItem.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     7,
+     5,
+     22,
+     18
+    ],
+    [
+     "A",
+     44,
+     3,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_172x32_af2e73f6b80c87da_14": {
+   "archives": [
+    "Menu/Es/EndMakeItem.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     7,
+     5,
+     22,
+     18
+    ],
+    [
+     "A",
+     44,
+     3,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_172x90_5d1960c6df0c2513_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     97,
+     32,
+     28,
+     27
+    ]
+   ]
+  },
+  "tex1_172x90_a049a2fcf71ff5b0_14": {
+   "archives": [
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     97,
+     32,
+     28,
+     27
+    ]
+   ]
+  },
+  "tex1_172x90_b8e714c475af1b85_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     97,
+     32,
+     28,
+     27
+    ]
+   ]
+  },
+  "tex1_172x90_bbe53288b7e53b37_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     97,
+     30,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x90_ce4ee50a8ab7448a_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "1",
+     91,
+     31,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x90_f8faf91eabb180dd_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "DODGE",
+     69,
+     31,
+     72,
+     29,
+     90,
+     31,
+     29,
+     29
+    ]
+   ]
+  },
+  "tex1_172x92_2bedf35ff194f831_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "DODGE",
+     68,
+     30,
+     72,
+     30,
+     89,
+     30,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_172x92_62b3c54816521c60_14": {
+   "archives": [
+    "Menu/Es/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_172x92_6bf819889c584dd6_14": {
+   "archives": [
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     73,
+     35,
+     32,
+     22
+    ],
+    [
+     "C",
+     111,
+     35,
+     33,
+     22
+    ]
+   ]
+  },
+  "tex1_172x92_7e582f073e4199bc_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     73,
+     35,
+     32,
+     22
+    ],
+    [
+     "C",
+     111,
+     35,
+     33,
+     22
+    ]
+   ]
+  },
+  "tex1_172x92_7f7c608a6912ac85_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     73,
+     35,
+     32,
+     22
+    ],
+    [
+     "C",
+     111,
+     35,
+     33,
+     22
+    ]
+   ]
+  },
+  "tex1_172x92_9f0ee0755d00e574_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "DODGE",
+     68,
+     30,
+     72,
+     30,
+     89,
+     30,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_172x92_b9a6d797116b2374_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     73,
+     35,
+     32,
+     22
+    ],
+    [
+     "C",
+     111,
+     35,
+     33,
+     22
+    ]
+   ]
+  },
+  "tex1_172x92_ce452c92350fbdce_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "DODGE",
+     68,
+     30,
+     72,
+     30,
+     89,
+     30,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_172x92_e43a194411e54c2b_14": {
+   "archives": [
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "DODGE",
+     68,
+     30,
+     72,
+     30,
+     89,
+     30,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_172x92_f4452e23583c145c_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     73,
+     35,
+     32,
+     22
+    ],
+    [
+     "C",
+     111,
+     35,
+     33,
+     22
+    ]
+   ]
+  },
+  "tex1_172x92_fd188b953a507097_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "1",
+     92,
+     30,
+     28,
+     28
+    ]
+   ]
+  },
+  "tex1_172x96_2ff13f9e78c03865_14": {
+   "archives": [
+    "Menu/De/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     50,
+     37,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_176x108_c56b7a8c3eea52d2_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     37,
+     26,
+     66,
+     55,
+     53.0,
+     36.5,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     31,
+     26,
+     76,
+     63
+    ]
+   ]
+  },
+  "tex1_176x112_a1a8814f9fe7e914_14": {
+   "archives": [
+    "Menu/It/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     50,
+     33,
+     34,
+     35
+    ]
+   ]
+  },
+  "tex1_176x130_5ea8f41e70fd487e_14": {
+   "archives": [
+    "Menu/En/PlayDispContent.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     30,
+     29,
+     67,
+     52,
+     46.5,
+     38.0,
+     34,
+     34
+    ]
+   ],
+   "clean": [
+    [
+     24,
+     29,
+     77,
+     60
+    ]
+   ]
+  },
+  "tex1_176x32_5597f182a7cc89b7_14": {
+   "archives": [
+    "Menu/It/BaseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     7,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_176x90_9d00b4f7adf0b185_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     97,
+     32,
+     28,
+     27
+    ]
+   ]
+  },
+  "tex1_178x32_18ef4dd3d6d41db8_14": {
+   "archives": [
+    "Menu/Fr/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     7,
+     3,
+     21,
+     22
+    ]
+   ]
+  },
+  "tex1_17x17_65d88b4127297ed1_14": {
+   "archives": [
+    "Menu/De/MakeItemTree.aar",
+    "Menu/En/MakeItemTree.aar",
+    "Menu/Es/MakeItemTree.aar",
+    "Menu/Fr/MakeItemTree.aar",
+    "Menu/It/MakeItemTree.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     1,
+     1,
+     15,
+     15
+    ]
+   ]
+  },
+  "tex1_18x20_f17fa3b9d92310aa_14": {
+   "archives": [
+    "Menu/De/PauseMenu.aar",
+    "Menu/De/StatusDetail.aar",
+    "Menu/En/PauseMenu.aar",
+    "Menu/En/StatusDetail.aar",
+    "Menu/Es/PauseMenu.aar",
+    "Menu/Es/StatusDetail.aar",
+    "Menu/Fr/PauseMenu.aar",
+    "Menu/Fr/StatusDetail.aar",
+    "Menu/It/PauseMenu.aar",
+    "Menu/It/StatusDetail.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     1,
+     1,
+     15,
+     16
+    ]
+   ]
+  },
+  "tex1_190x41_4f716a7f1c3946a5_14": {
+   "archives": [
+    "Menu/Fr/Title/TitleTop.aar"
+   ],
+   "glyphs": [
+    [
+     "A_MENU",
+     154,
+     4,
+     30,
+     30
+    ]
+   ]
+  },
+  "tex1_192x32_9042ac124bceabab_14": {
+   "archives": [
+    "Menu/It/NextIsland.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     9,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_194x32_2a1984b85848cdab_14": {
+   "archives": [
+    "Menu/It/EndMakeItem.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     7,
+     5,
+     22,
+     18
+    ],
+    [
+     "A",
+     44,
+     3,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_194x32_ee2e7afb72893777_14": {
+   "archives": [
+    "Menu/De/EndMakeItem.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     7,
+     5,
+     22,
+     18
+    ],
+    [
+     "A",
+     44,
+     3,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_208x32_e3529503e0e7a04c_14": {
+   "archives": [
+    "Menu/De/StatusDetail.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_21x23_5adbdc6a265ef281_14": {
+   "archives": [
+    "Menu/De/PauseMenu.aar",
+    "Menu/En/PauseMenu.aar",
+    "Menu/Es/PauseMenu.aar",
+    "Menu/Fr/PauseMenu.aar",
+    "Menu/It/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "SHAKE",
+     0,
+     0,
+     21,
+     23,
+     0,
+     1,
+     21,
+     21
+    ]
+   ]
+  },
+  "tex1_24x24_399396cdc0d0a7d3_14": {
+   "archives": [
+    "Menu/SimpleWindow.aar",
+    "resource/SaveLoad.aar"
+   ],
+   "glyphs": [
+    [
+     "A_MENU",
+     2,
+     4,
+     20,
+     19
+    ]
+   ]
+  },
+  "tex1_24x24_6dd4aa9708ed2578_14": {
+   "archives": [
+    "Menu/SimpleWindow.aar",
+    "resource/SaveLoad.aar"
+   ],
+   "glyphs": [
+    [
+     "A_MENU",
+     2,
+     1,
+     20,
+     21
+    ]
+   ]
+  },
+  "tex1_25x16_8e5e4aff042ae348_14": {
+   "archives": [
+    "Menu/De/PauseMenu.aar",
+    "Menu/En/PauseMenu.aar",
+    "Menu/Es/PauseMenu.aar",
+    "Menu/Fr/PauseMenu.aar",
+    "Menu/It/PauseMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     2,
+     1,
+     20,
+     13
+    ]
+   ]
+  },
+  "tex1_27x34_d0345f16d6fe85d2_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "B",
+     3,
+     2,
+     21,
+     30
+    ]
+   ]
+  },
+  "tex1_312x74_58156bd9f3f22a1b_14": {
+   "archives": [
+    "Menu/Es/MissionWindow.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     19,
+     12,
+     34,
+     33
+    ]
+   ]
+  },
+  "tex1_312x74_67c5a23383d825d9_14": {
+   "archives": [
+    "Menu/Fr/MissionWindow.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     19,
+     12,
+     34,
+     33
+    ]
+   ]
+  },
+  "tex1_312x74_6e376f7315ae46cf_14": {
+   "archives": [
+    "Menu/It/MissionWindow.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     19,
+     12,
+     34,
+     33
+    ]
+   ]
+  },
+  "tex1_312x74_94d93917817ff475_14": {
+   "archives": [
+    "Menu/De/MissionWindow.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     19,
+     12,
+     34,
+     33
+    ]
+   ]
+  },
+  "tex1_312x74_aba42658a0c0e98a_14": {
+   "archives": [
+    "Menu/En/MissionWindow.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     19,
+     12,
+     34,
+     33
+    ]
+   ]
+  },
+  "tex1_32x21_e1d93414012ec036_14": {
+   "archives": [
+    "Menu/De/Title/TitleMenu.aar",
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Title/TitleMenu.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Title/TitleMenu.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Title/TitleMenu.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Title/TitleMenu.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     2,
+     1,
+     26,
+     17
+    ]
+   ]
+  },
+  "tex1_32x33_5203bc919ae6c4e9_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     2,
+     3,
+     27,
+     26
+    ]
+   ]
+  },
+  "tex1_33x33_3f5f0d2d71d0bfc6_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "RT",
+     3,
+     3,
+     27,
+     27
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_33x33_76ade3aa69b6c42d_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "PLUS",
+     3,
+     2,
+     27,
+     28
+    ]
+   ]
+  },
+  "tex1_33x33_8176de0ed649fa59_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     3,
+     3,
+     27,
+     27
+    ]
+   ]
+  },
+  "tex1_33x33_9e96f63451f2d3f6_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "1",
+     3,
+     3,
+     27,
+     27
+    ]
+   ]
+  },
+  "tex1_35x29_9f6e99a86a1d9138_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     2,
+     2,
+     30,
+     24
+    ]
+   ]
+  },
+  "tex1_77x34_c4f6dcb470fd2d1c_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "DODGE",
+     2,
+     2,
+     72,
+     29,
+     24,
+     2,
+     29,
+     29
+    ]
+   ]
+  },
+  "tex1_78x32_0204eb6e8c79095c_14": {
+   "archives": [
+    "Menu/Fr/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_82x32_a6a81efbccef7b94_14": {
+   "archives": [
+    "Menu/De/CostumeChange.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     6,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_88x32_a21af01e5a878731_14": {
+   "archives": [
+    "Menu/De/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     10,
+     4,
+     22,
+     19
+    ]
+   ]
+  },
+  "tex1_90x32_367d1b52961450e2_14": {
+   "archives": [
+    "Menu/Es/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_90x32_55c514859ef376c1_14": {
+   "archives": [
+    "Menu/Fr/ItemMenu.aar"
+   ],
+   "glyphs": [
+    [
+     "MINUS",
+     6,
+     3,
+     22,
+     22
+    ]
+   ]
+  },
+  "tex1_90x32_8191196da135717d_14": {
+   "archives": [
+    "Menu/It/CostumeChange.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     6,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_92x58_4582974db77cf121_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     10,
+     7,
+     17,
+     17
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_92x58_f0befc52c6b4d8f5_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     13,
+     7,
+     17,
+     17
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_92x60_5633c1faf8142e39_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     11,
+     6,
+     17,
+     17
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_92x60_706af417ad6a1e2a_14": {
+   "archives": [
+    "Menu/Es/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     6,
+     6,
+     17,
+     17
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_92x60_914ea5b85f1d4418_14": {
+   "archives": [
+    "Menu/En/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     11,
+     6,
+     17,
+     17
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_92x60_a89e8b4ca39baf17_14": {
+   "archives": [
+    "Menu/Fr/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     6,
+     6,
+     17,
+     17
+    ]
+   ],
+   "auto": true
+  },
+  "tex1_92x60_e7bc80cfbeecf056_14": {
+   "archives": [
+    "Menu/De/Tutorial.aar",
+    "Menu/En/Tutorial.aar",
+    "Menu/Es/Tutorial.aar",
+    "Menu/Fr/Tutorial.aar",
+    "Menu/It/Tutorial.aar"
+   ],
+   "glyphs": [
+    [
+     "A",
+     9,
+     6,
+     17,
+     17
+    ]
+   ]
+  },
+  "tex1_94x32_c577d2ee3d54ac4d_14": {
+   "archives": [
+    "Menu/En/CostumeChange.aar",
+    "Menu/Fr/CostumeChange.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     6,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_94x32_eae0107b03fd42fd_14": {
+   "archives": [
+    "Menu/It/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     10,
+     4,
+     22,
+     19
+    ]
+   ]
+  },
+  "tex1_96x32_558ac71229e5dc72_14": {
+   "archives": [
+    "Menu/Fr/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_96x32_5ef7b16c4da26c88_14": {
+   "archives": [
+    "Menu/En/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_96x32_6d3d86905e0ec5c6_14": {
+   "archives": [
+    "Menu/De/PictBook.aar",
+    "Menu/En/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_96x32_c43884afe7d53255_14": {
+   "archives": [
+    "Menu/It/PictBook.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_96x32_eedd41475981fe44_14": {
+   "archives": [
+    "Menu/En/Battle/BattleCharaSelect.aar",
+    "Menu/Fr/Battle/BattleCharaSelect.aar"
+   ],
+   "glyphs": [
+    [
+     "Z",
+     10,
+     4,
+     22,
+     19
+    ]
+   ]
+  },
+  "tex1_98x32_244c20baea702c5e_14": {
+   "archives": [
+    "Menu/It/StatusDetail.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     3,
+     7,
+     24,
+     16
+    ]
+   ]
+  },
+  "tex1_98x32_8fabbc2c2b56c0bf_14": {
+   "archives": [
+    "Menu/Es/CostumeChange.aar"
+   ],
+   "glyphs": [
+    [
+     "C",
+     6,
+     7,
+     24,
+     16
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+LIBRARY vcruntime140.dll
+EXPORTS
+    memcpy
+    memmove
+    memset
+    memcmp
+    __CxxFrameHandler3
+    __CxxFrameHandler4
+    __C_specific_handler

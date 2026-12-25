@@ -1,0 +1,98 @@
+One Piece Unlimited Cruise 1 et 2 — portage PC (recompilation statique)
+=========================================================================
+
+Ce paquet NE CONTIENT PAS les jeux. Il les reconstruit pour PC à partir de
+VOS propres copies des disques Wii européens, au format .rvz, .iso, .wbfs,
+.ciso, .gcz ou .wia :
+  - One Piece Unlimited Cruise 1 – The Treasure Beneath the Waves (ID ROUPAF)
+  - One Piece Unlimited Cruise 2 – Awakening of a Hero (ID RIUPAF)
+Chaque épisode s'installe séparément et a son propre exécutable.
+
+Installation
+------------
+1. Décompressez ce dossier où vous voulez (prévoir environ 6 Go libres par
+   épisode).
+2. Lancez « OPUC Launcher.exe ».
+3. Cliquez sur « Installer un jeu depuis mon disque… » et choisissez votre
+   fichier : l'épisode est reconnu automatiquement. Le launcher :
+     - extrait le disque (3 à 4 Go) dans le dossier de l'épisode
+       (ROUPAF\jeu\ pour UC1, RIUPAF\jeu\ pour UC2),
+     - vérifie que l'exécutable du jeu est bien la version attendue,
+     - traduit le code PowerPC du jeu en C++ puis le compile en game.dll
+       (quelques minutes selon le processeur).
+   Aucun logiciel supplémentaire n'est nécessaire : le compilateur (LLVM)
+   et Python sont fournis dans le dossier toolchain\.
+   Recommencez avec l'autre disque pour installer le second épisode.
+4. À la fin, le launcher propose de créer un raccourci
+   « One Piece Unlimited Cruise 1 » (ou « 2 ») sur le bureau.
+
+Jouer
+-----
+Une fois un épisode installé, double-cliquez simplement sur
+« One Piece Unlimited Cruise 1.exe » ou « One Piece Unlimited Cruise 2.exe »
+(ou sur le raccourci du bureau) : le jeu démarre directement, sans passer
+par le launcher. Les boutons « Jouer » du launcher font la même chose.
+« OPUC Launcher.exe » ne sert qu'à installer le jeu, changer les réglages
+de démarrage ou recréer le raccourci.
+
+Configuration requise : Windows 10 ou 11 64 bits, carte graphique
+compatible DirectX 12, manette Xbox (ou compatible XInput) recommandée.
+
+Commandes (manette Xbox → Wiimote + Nunchuk)
+---------------------------------------------
+Stick gauche : stick du Nunchuk        X : bouton A      A : bouton B
+Croix : croix de la Wiimote            B : secouer la Wiimote
+(dans les menus : A = bouton A, B = bouton B)
+Y : secouer le Nunchuk                 LB : C      RB : 1
+Clic du stick gauche : Z               LT : esquiver (A + B, en jeu)
+Start / Back : + / −
+Stick droit : incliner la Wiimote (canne à pêche)
+RT : lancer la ligne (pêche) : maintenir, une jauge oscille, relâcher au
+     bon moment pour choisir la puissance du lancer
+Clavier : ZQSD/flèches (stick), Espace (A), Maj (B), E / R (secouer),
+A (esquiver), C, Ctrl (Z), 1, 2, Entrée (+), Retour (−), IJKL (croix),
+F (lancer la ligne), pavé numérique 8 4 2 6 (incliner la Wiimote).
+Toutes ces touches (manette et clavier) se changent dans le menu F10,
+pages « Manette » et « Clavier ».
+
+Réglages en jeu
+---------------
+F10 (ou clic des deux sticks de la manette) : menu des réglages, le jeu est
+mis en pause. Pages Affichage, Image, Son, Jeu, Manette, Clavier et Mods : LB / RB
+(ou Page préc. / Page suiv.) pour passer de l'une à l'autre. Plein écran, format d'image 16:9 / 4:3, résolution de rendu
+(fenêtre, 720p, 1080p, 1440p, 4K ; appliquée immédiatement), filtrage
+anisotrope des textures (jusqu'à 16x), shader d'amélioration de l'image
+(anticrénelage FXAA, netteté, couleurs vives, contraste, rayons de soleil
+calculés avec la profondeur de la scène et la position du soleil, vignettage),
+compteur
+d'images, volume, son coupé, langue du jeu, vibrations, touches de la manette
+et du clavier. Le format d'image et la langue
+s'appliquent au prochain démarrage du jeu.
+
+Mode Kaizo (page Mods) : les ennemis et les boss ont les statistiques du
+mode Difficile (même en Normal), font deux fois plus de dégâts et sont deux
+fois plus rapides (déplacements, animations, attaques). Jouable dès une
+nouvelle partie. Les statistiques et les dégâts changent au prochain
+chargement de zone, la vitesse tout de suite.
+F11 : plein écran / fenêtre.
+Les réglages sont enregistrés dans opuc.ini (partagé avec le launcher et
+commun aux deux épisodes).
+
+Dossiers
+--------
+runtime\           moteur du portage, commun aux deux épisodes
+ROUPAF\, RIUPAF\   un dossier par épisode installé (UC1, UC2) :
+    game.dll       code du jeu recompilé à l'installation
+    jeu\           fichiers extraits de votre disque
+    textures\      icônes de manette Xbox
+    nand\          sauvegardes et réglages de la console émulée
+opuc.ini           réglages (launcher et menu F10)
+logs\              journaux (installation.log, ROUPAF.log, RIUPAF.log) à
+                   joindre en cas de problème
+
+Une installation faite avec une version précédente du paquet (UC1 seul) est
+rangée automatiquement dans ROUPAF\ au premier lancement, sauvegardes
+comprises.
+
+Ne partagez jamais les dossiers ROUPAF\ et RIUPAF\ : ils contiennent les
+jeux, protégés par le droit d'auteur.

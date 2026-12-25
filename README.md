@@ -58,6 +58,58 @@ To report a bug, open an issue and attach:
 
 ---
 
+## Building from source
+
+This repository holds the full source code of the port: the static recompiler, the PC runtime, the launcher and the packaging scripts. It contains **no game code or data**: the recompiled C++ (`gen/`, `gen_RIUPAF/`) is generated from your own disc and is never committed.
+
+### Layout
+
+| Path | Contents |
+|---|---|
+| `runtime/` | PC runtime: OS replacement (threads, memory, disc, NAND, IOS), GX graphics on Aurora, audio, input, F10 menu, mods |
+| `tools/recomp/recomp.py` | Static recompiler: PowerPC (`main.dol`) → C++ |
+| `config/ROUPAF`, `config/RIUPAF` | Per-game recompilation config: function boundaries (`symbols.txt`, `splits.txt`), host-replaced functions (`hle.txt`), hooks and addresses used by the runtime |
+| `tools/launcher/` | Launcher and direct-play executables (C#, .NET Framework 4) |
+| `tools/package/` | Release packaging (`package.ps1`), the `game.dll` build stub, license notices, release notes |
+| `tools/icons/` | Xbox / PlayStation / Switch button prompts (Kenney, CC0) and the in-game icon manifests |
+| `patches/aurora.patch` | Changes applied on top of [Aurora](https://github.com/encounter/aurora) |
+
+### Requirements
+
+- Windows 10/11 x64, Visual Studio 2022 or later with the C++ workload (MSVC libraries and Windows SDK), CMake 3.25+ and Ninja, Git.
+- [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `C:\llvm-mingw` (its clang-cl and lld-link are used in MSVC mode). Adjust `tools\msvcenv.bat` if your paths differ.
+- Python 3.10+.
+- [decomp-toolkit](https://github.com/encounter/decomp-toolkit) (`dtk.exe`), placed in `tools\`.
+- Your own European disc image of the game(s).
+
+### Steps
+
+For UC1 (below). For UC2, replace `ROUPAF` with `RIUPAF`, `gen` with `gen_RIUPAF` and `build\msvc` with `build\msvc2`.
+
+```powershell
+# 1. Aurora at the tested commit, with the port's patch
+powershell -ExecutionPolicy Bypass -File tools\setup_aurora.ps1
+
+# 2. Extract your disc (the recompiler reads orig\ROUPAF\sys\main.dol)
+tools\dtk.exe disc extract "path\to\your\disc.rvz" orig\ROUPAF
+
+# 3. Translate the game's PowerPC code to C++
+python -I tools\recomp\recomp.py config\ROUPAF gen
+
+# 4. Configure and build
+cmd /c "tools\msvcenv.bat cmake -S . -B build\msvc -G Ninja -DGEN_DIR=gen"
+cmd /c "tools\msvcenv.bat ninja -C build\msvc opuc"
+
+# 5. Run, passing the extracted disc folder
+build\msvc\opuc.exe orig\ROUPAF
+```
+
+The release zip is produced by `tools\package\package.ps1`. It builds `opuc.exe` without the game code; the launcher then compiles `game.dll` on the player's PC from their own disc.
+
+Never commit `orig/`, disc images, `gen*/`, `game.dll`, saves (`nand/`) or extracted textures: `.gitignore` excludes them.
+
+---
+
 ## How this port was made
 
 This recompilation was built largely with Claude Code (Anthropic's AI coding agent), working step by step with me who directed the work, played and tested every change and decided what the port should become.
@@ -66,6 +118,8 @@ This recompilation was built largely with Claude Code (Anthropic's AI coding age
 
 ## Legal
 
-*One Piece Unlimited Cruise* and all related names and artwork belong to their respective owners (Eiichiro Oda / Shueisha / Toei Animation, Bandai Namco Entertainment, Ganbarion, Nintendo). This project is **not affiliated with or endorsed by** any of them. It contains no game code or game data: you must own the game and provide your own disc image. Please support the official releases.
+*One Piece Unlimited Cruise* and all related names and artwork belong to their respective owners (Eiichiro Oda / Shueisha / Toei Animation, Bandai Namco Entertainment, Ganbarion, Nintendo). This project is **not affiliated with or endorsed by** any of them. This repository and the releases contain no game code or game data: you must own the game and provide your own disc image. Please support the official releases.
+
+The source code of this port is released under the [MIT License](LICENSE). It does not cover the games themselves, nor third-party components, which keep their own licenses.
 
 Third-party components bundled in the release (Aurora, Dawn, DirectX Shader Compiler, SDL 3, LLVM, Python, decomp-toolkit, Kenney Input Prompts…) are listed in `THIRD_PARTY.txt`, with their full license texts in the `LICENSES\` folder of the zip.

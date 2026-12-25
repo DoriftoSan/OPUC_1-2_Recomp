@@ -1,0 +1,29 @@
+Composants tiers inclus dans ce paquet
+=======================================
+
+Textes complets des licences dans le dossier LICENSES\ (icônes Kenney :
+sdk\icons\kenney\License.txt).
+
+runtime\
+  Aurora (encounter/aurora) ................ MIT                https://github.com/encounter/aurora
+  Dawn / Tint (webgpu_dawn.dll) ............ BSD 3 clauses      https://dawn.googlesource.com/dawn
+  DirectX Shader Compiler (dxcompiler.dll,
+    dxil.dll) .............................. Licence NCSA (Université de l'Illinois)
+                                                                https://github.com/microsoft/DirectXShaderCompiler
+  SDL 3 .................................... zlib               https://libsdl.org
+  libpng, zlib ............................. libpng / zlib
+  Abseil, fmt, FreeType, Dear ImGui, Tracy,
+    xxHash, Zstandard, SQLite (domaine public), nlohmann/json
+  Bibliothèques d'exécution Visual C++ (vcruntime140*.dll, msvcp140*.dll,
+    concrt140.dll…) ........................ Microsoft, redistribuables avec l'application
+
+toolchain\
+  LLVM / clang / lld (llvm-mingw) .......... Apache 2.0 avec exception LLVM
+                                                                https://github.com/mstorsjo/llvm-mingw
+  Python 3.10 .............................. PSF License        https://www.python.org
+  decomp-toolkit (dtk.exe) ................. MIT ou Apache 2.0  https://github.com/encounter/decomp-toolkit
+  Kenney Input Prompts (icônes manette) ... CC0 1.0             https://kenney.nl/assets/input-prompts
+
+« One Piece Unlimited Cruise » est une marque de ses ayants droit. Ce projet
+n'est ni affilié ni approuvé par Nintendo, Bandai Namco ou Ganbarion. Il ne
+contient aucun élément du jeu : l'utilisateur doit fournir sa propre copie.

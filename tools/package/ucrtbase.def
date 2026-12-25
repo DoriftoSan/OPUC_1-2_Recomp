@@ -1,0 +1,15 @@
+LIBRARY ucrtbase.dll
+EXPORTS
+    sqrt
+    sqrtf
+    trunc
+    truncf
+    nearbyint
+    ldexp
+    floor
+    floorf
+    ceil
+    ceilf
+    fabs
+    fmod
+    fmodf
